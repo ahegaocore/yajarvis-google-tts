@@ -1,7 +1,7 @@
 {
   "id": "google-tts",
   "name": "Google Cloud TTS",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Озвучка Google Cloud TTS для «Своего пайплайна (STT → LLM → TTS)»: русские голоса WaveNet, Chirp 3 HD и Standard со своим API-ключом. Плагин жёстко держит бесплатный объём Google: WaveNet+Standard 4 млн знаков/мес, Chirp 3 HD 1 млн/мес — запрос сверх лимита отклоняется до отправки. Выберите Google Cloud TTS на шаге TTS в профиле ассистента.",
   "author": "ahegaocore",
   "homepage": "https://github.com/ahegaocore/yajarvis-google-tts",

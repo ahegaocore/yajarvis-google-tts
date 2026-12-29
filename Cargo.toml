@@ -1,6 +1,6 @@
 [package]
 name = "google-tts"
-version = "1.0.1"
+version = "1.0.2"
 edition = "2024"
 license = "MIT"
 description = "YaJarvis TTS plugin: Google Cloud TTS (WaveNet/Chirp 3 HD/Standard ru-RU) with own API key and a hard free-tier monthly character cap"
